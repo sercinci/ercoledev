@@ -1,4 +1,12 @@
+import { readFileSync } from "node:fs";
+import { join } from "node:path";
+
 export const ogSize = { width: 1200, height: 630 };
+
+/** ED logo inlined as a data URI so link previews (chat apps, AI assistants, socials) show the brand. */
+const logoSrc = `data:image/png;base64,${readFileSync(
+  join(process.cwd(), "public/images/ED-512.png")
+).toString("base64")}`;
 
 type OgCardProps = {
   badge: string;
@@ -18,9 +26,18 @@ export const OgCard = ({ badge, subtitle, url, note }: OgCardProps) => (
       justifyContent: "space-between",
       background: "#0a0a0a",
       padding: "72px",
+      position: "relative",
       fontFamily: "sans-serif",
     }}
   >
+    {/* eslint-disable-next-line @next/next/no-img-element -- Satori renders plain <img> only */}
+    <img
+      src={logoSrc}
+      width={150}
+      height={150}
+      alt=""
+      style={{ position: "absolute", top: 60, right: 72 }}
+    />
     <div style={{ display: "flex", flexDirection: "column" }}>
       <div
         style={{

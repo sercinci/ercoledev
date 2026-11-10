@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ArrowRight, FileText, Github, Linkedin, Mail } from "lucide-react";
 import { email, githubUrl, linkedinUrl } from "@/lib/links";
+import { AskAIInline } from "@/components/AskAI";
 
 const highlights = [
   { value: "10", label: "years shipping production software" },
@@ -55,7 +56,7 @@ export const Hero = () => {
               run on. Ten years of real-time AI voice, large distributed systems on AWS and startups
               taken from zero to launch.
             </p>
-            <div className="flex flex-wrap gap-4 mb-8">
+            <div className="flex flex-wrap gap-4 mb-5">
               <Link
                 href="/services"
                 className="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-opacity"
@@ -69,6 +70,7 @@ export const Hero = () => {
                 <FileText size={18} /> Read my CV
               </Link>
             </div>
+            <AskAIInline />
             <div className="flex gap-3">
               {socials.map(social => (
                 <a

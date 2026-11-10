@@ -5,6 +5,7 @@ import { Experience } from "@/components/Experience";
 import { Skills } from "@/components/Skills";
 import { Portfolio } from "@/components/Portfolio";
 import { Volunteering } from "@/components/Volunteering";
+import { AskAI } from "@/components/AskAI";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
 import { ogImageCv } from "@/lib/seo";
@@ -72,6 +73,7 @@ export default function Cv() {
       <Skills />
       <Portfolio variant="all" />
       <Volunteering />
+      <AskAI />
       <Contact variant="general" />
       <Footer />
     </main>

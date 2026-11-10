@@ -45,7 +45,13 @@ const graph = {
       givenName: "Federico",
       familyName: "Ercole",
       url: siteUrl,
-      image: `${siteUrl}/images/ED-512.png`,
+      image: {
+        "@type": "ImageObject",
+        url: `${siteUrl}/images/federico-ercole.jpg`,
+        width: 800,
+        height: 800,
+        caption: "Federico Ercole",
+      },
       email: "mailto:federico@ercole.dev",
       jobTitle: "Senior Software & Product Engineer",
       description:
@@ -82,6 +88,7 @@ const graph = {
       name: "ErcoleDev",
       url: siteUrl,
       image: `${siteUrl}/images/ED-512.png`,
+      logo: `${siteUrl}/images/ED-512.png`,
       description:
         "Freelance software engineering by Federico Ercole. AI voice agents, agentic AI enablement, cloud architecture reviews and Next.js business websites, sold as fixed-scope and fixed-price packages.",
       email: "mailto:federico@ercole.dev",
@@ -137,8 +144,5 @@ const graph = {
 };
 
 export const StructuredData = () => (
-  <script
-    type="application/ld+json"
-    dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }}
-  />
+  <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(graph) }} />
 );

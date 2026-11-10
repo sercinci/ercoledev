@@ -87,6 +87,12 @@ export default function RootLayout({
     <html lang="en" suppressHydrationWarning>
       <head>
         <meta name="0cred-verification" content="71308b8d-1604-4e7a-b3e8-fc49d5487664" />
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms.txt"
+          title="Profile for AI assistants"
+        />
         <StructuredData />
       </head>
       <body className={`${outfit.variable} antialiased bg-background text-foreground`}>
