@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { Header } from "@/components/Header";
 import { Experience } from "@/components/Experience";
 import { Skills } from "@/components/Skills";
@@ -56,15 +55,9 @@ export default function Cv() {
               working as an engineer, as a tech lead and as a CTO-level contributor to European
               startups.
             </p>
-            <p className="text-muted-foreground mb-8">
+            <p className="text-muted-foreground">
               🇮🇹 Italian, 🇬🇧 English, 🇩🇪 German, 🇷🇴 Romanian, 🇫🇷 French
             </p>
-            <Link
-              href="/services"
-              className="inline-block px-6 sm:px-8 py-3 rounded-full bg-primary text-primary-foreground text-sm sm:text-base font-semibold hover:opacity-90 transition-opacity"
-            >
-              Looking to hire me for a project?
-            </Link>
           </div>
         </div>
       </section>

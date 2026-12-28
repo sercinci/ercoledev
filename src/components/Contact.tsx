@@ -30,7 +30,7 @@ const copy = {
   general: {
     heading: "Get in Touch",
     intro:
-      "A project, a role or a question about something I built. Write me a few lines and I reply within a day.",
+      "A role or a question about something I built. Write me a few lines and I reply within a day.",
     note: "Based in Vienna, working remotely across Europe.",
     subject: "Hello from ercole.dev",
     body: ["Hi Federico,", ""],

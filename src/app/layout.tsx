@@ -17,7 +17,7 @@ export const metadata: Metadata = {
     template: "%s | Federico Ercole",
   },
   description:
-    "Federico Ercole, senior software and product engineer in Vienna. Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Available for freelance projects.",
+    "Federico Ercole, senior software and product engineer in Vienna. Ten years building real-time AI voice, distributed systems on AWS and full-stack products.",
   applicationName: "ErcoleDev",
   authors: [{ name: "Federico Ercole", url: siteUrl }],
   creator: "Federico Ercole",
@@ -26,14 +26,8 @@ export const metadata: Metadata = {
     "Federico Ercole",
     "senior software engineer Vienna",
     "product engineer Vienna",
-    "freelance software engineer Vienna",
     "AI voice agent developer",
-    "agentic AI consultant",
-    "cloud architecture review",
-    "AWS serverless consultant",
     "Next.js developer Vienna",
-    "freelance AI engineer Europe",
-    "workflow automation freelancer",
     "ErcoleDev",
   ],
   category: "technology",
@@ -47,14 +41,14 @@ export const metadata: Metadata = {
     url: siteUrl,
     title: "Federico Ercole | Senior Software & Product Engineer in Vienna",
     description:
-      "Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Work with me or read the full CV.",
+      "Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Read the full CV.",
     images: [ogImage],
   },
   twitter: {
     card: "summary_large_image",
     title: "Federico Ercole | Senior Software & Product Engineer in Vienna",
     description:
-      "Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Work with me or read the full CV.",
+      "Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Read the full CV.",
     images: [ogImage],
   },
   icons: {

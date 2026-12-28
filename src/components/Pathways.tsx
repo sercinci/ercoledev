@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import Link from "next/link";
-import { ArrowRight, Briefcase, Check, FileText } from "lucide-react";
+import { ArrowRight, Check, FileText } from "lucide-react";
 import type { LucideIcon } from "lucide-react";
 
 type Pathway = {
@@ -17,22 +17,6 @@ type Pathway = {
 };
 
 const pathways: Pathway[] = [
-  {
-    icon: Briefcase,
-    audience: "For clients",
-    title: "Commission a project",
-    description:
-      "Fixed scope and a fixed price, agreed before we start. I take on a small number of projects at a time and own each one from the first call to production.",
-    points: [
-      "AI voice agents and agentic automation",
-      "Cloud architecture reviews",
-      "Fast business websites you own outright",
-      "Consultancy on systems you already run",
-    ],
-    cta: "See offers & prices",
-    href: "/services",
-    featured: true,
-  },
   {
     icon: FileText,
     audience: "For recruiters and hiring teams",
@@ -57,11 +41,11 @@ export const Pathways = () => {
         <div className="max-w-3xl mx-auto text-center mb-12">
           <h2 className="text-3xl md:text-4xl font-bold mb-4">How We Can Work Together</h2>
           <p className="text-lg text-muted-foreground">
-            Hiring me for a project or for a role? Each one has its own page.
+            Hiring me for a role? The full CV has its own page.
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+        <div className="grid gap-8 max-w-xl mx-auto">
           {pathways.map((pathway, index) => (
             <motion.div
               key={pathway.href}

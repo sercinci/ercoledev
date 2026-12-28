@@ -5,7 +5,7 @@ import { motion } from "framer-motion";
 import { Check, CircleHelp, Copy, ExternalLink, Sparkles } from "lucide-react";
 import { siteUrl } from "@/lib/seo";
 
-const prompt = `Read ${siteUrl}/llms.txt and ${siteUrl}/cv, then give me a short, honest summary of Federico Ercole: who he is, his strongest skills, the most relevant experience, notable projects, and how he could help me as a freelancer or a hire. End with how to contact him.`;
+const prompt = `Read ${siteUrl}/llms.txt and ${siteUrl}/cv, then give me a short, honest summary of Federico Ercole: who he is, his strongest skills, the most relevant experience, notable projects, and how he could help me as a hire. End with how to contact him.`;
 
 const encoded = encodeURIComponent(prompt);
 

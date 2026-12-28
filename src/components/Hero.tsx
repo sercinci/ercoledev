@@ -3,7 +3,7 @@
 import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, FileText, Github, Linkedin, Mail } from "lucide-react";
+import { FileText, Github, Linkedin, Mail } from "lucide-react";
 import { email, githubUrl, linkedinUrl } from "@/lib/links";
 import { AskAIInline } from "@/components/AskAI";
 
@@ -34,17 +34,6 @@ export const Hero = () => {
             transition={{ duration: 0.5 }}
             className="order-2 md:order-1"
           >
-            <Link
-              href="/services"
-              className="inline-flex items-center gap-2 px-3 py-1 mb-4 rounded-full bg-primary/10 text-primary text-sm font-medium border border-primary/20 hover:bg-primary/20 transition-colors"
-            >
-              <span className="relative flex h-2 w-2">
-                <span className="absolute inline-flex h-full w-full rounded-full bg-primary opacity-75 animate-ping" />
-                <span className="relative inline-flex rounded-full h-2 w-2 bg-primary" />
-              </span>
-              Available for freelance projects
-              <ArrowRight size={14} />
-            </Link>
             <h1 className="text-5xl md:text-7xl font-bold leading-tight mb-4">
               Federico <span className="text-primary">Ercole</span>
             </h1>
@@ -57,12 +46,6 @@ export const Hero = () => {
               taken from zero to launch.
             </p>
             <div className="flex flex-wrap gap-4 mb-5">
-              <Link
-                href="/services"
-                className="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-primary text-primary-foreground font-semibold hover:opacity-90 transition-opacity"
-              >
-                Work with me <ArrowRight size={18} />
-              </Link>
               <Link
                 href="/cv"
                 className="inline-flex items-center gap-2 px-8 py-3 rounded-full bg-secondary text-secondary-foreground border border-white/10 hover:bg-white/5 transition-colors"

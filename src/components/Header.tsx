@@ -27,9 +27,8 @@ const cvNav = [
   { name: "Contact", href: "#contact" },
 ];
 
-/** The two pages the landing leads to. Each page links to the ones it is not. */
+/** The pages the landing leads to. Each page links to the ones it is not. */
 const pages = [
-  { name: "Work with me", href: "/services" },
   { name: "Full CV", href: "/cv" },
 ];
 

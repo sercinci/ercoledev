@@ -5,7 +5,6 @@ import { About } from "@/components/About";
 import { Pathways } from "@/components/Pathways";
 import { Contact } from "@/components/Contact";
 import { Footer } from "@/components/Footer";
-import { MovedSectionRedirect } from "@/components/MovedSectionRedirect";
 import { ogImage } from "@/lib/seo";
 
 export const metadata: Metadata = {
@@ -13,7 +12,7 @@ export const metadata: Metadata = {
     absolute: "Federico Ercole | Senior Software & Product Engineer in Vienna",
   },
   description:
-    "Federico Ercole, senior software and product engineer in Vienna. Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Available for freelance projects.",
+    "Federico Ercole, senior software and product engineer in Vienna. Ten years building real-time AI voice, distributed systems on AWS and full-stack products.",
   alternates: {
     canonical: "/",
   },
@@ -22,7 +21,7 @@ export const metadata: Metadata = {
     url: "/",
     title: "Federico Ercole | Senior Software & Product Engineer in Vienna",
     description:
-      "Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Work with me or read the full CV.",
+      "Ten years building real-time AI voice, distributed systems on AWS and full-stack products. Read the full CV.",
     images: [ogImage],
   },
 };
@@ -30,7 +29,6 @@ export const metadata: Metadata = {
 export default function Home() {
   return (
     <main className="min-h-screen">
-      <MovedSectionRedirect />
       <Header />
       <Hero />
       <About />
